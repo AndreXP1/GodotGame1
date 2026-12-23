@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bn3j1dpc1ffhs"]
 
-[ext_resource type="Script" uid="uid://bmsiliofenpsj" path="res://enemy.gd" id="1_7k104"]
+[ext_resource type="Script" uid="uid://bmsiliofenpsj" path="res://Scripts/enemy.gd" id="1_7k104"]
 [ext_resource type="AudioStream" uid="uid://collj63u232ur" path="res://AudioAssets/pop.ogg" id="2_4gyqm"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_7k104"]
